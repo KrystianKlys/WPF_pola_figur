@@ -5,9 +5,12 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:WPF_pola_figur"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="MainWindow" Height="800" Width="1000">
     <Grid>
         <Grid.RowDefinitions>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
             <RowDefinition Height="auto"></RowDefinition>
             <RowDefinition Height="auto"></RowDefinition>
             <RowDefinition Height="auto"></RowDefinition>
@@ -184,5 +187,62 @@
             x:Name="Obicz_obwod_prostkat"
             Content="Obicz obwód"
             Margin="5" Click="Obicz_obwod_prostkat_Click"/>
+        <Polygon Points="50,0 100,100 0,100"
+            Fill="Red"
+            Grid.RowSpan="2"
+            Grid.Row="10"
+            Grid.Column="0"
+            HorizontalAlignment="Center"/>
+        <Label Grid.Row="9" Grid.Column="0"
+           Grid.ColumnSpan="5"
+           Content="Trójkąt"
+           VerticalContentAlignment="Center"
+           HorizontalContentAlignment="Center"
+           FontSize="24"
+           FontWeight="Bold"
+           Background="LightGray"
+           />
+        <Label
+            VerticalContentAlignment="Center"
+            HorizontalContentAlignment="Center"
+            Grid.Row="10" Grid.Column="1"
+            Width="100"
+            Height="33.33"
+            Content="Bok prostokątu: "
+            Margin="5"/>
+        <Label
+            VerticalContentAlignment="Center"
+            HorizontalContentAlignment="Center"
+            Grid.Row="11" Grid.Column="1"
+            Width="100"
+            Height="33.33"
+            Content="Bok prostokątu: "
+            Margin="5"/>
+        <TextBox 
+            VerticalContentAlignment="Center"
+            HorizontalContentAlignment="Center"
+            Grid.Row="10" Grid.Column="2"
+            Width="100"
+            Margin="5"
+            x:Name="troj_pod"/>
+        <TextBox 
+            VerticalContentAlignment="Center"
+            HorizontalContentAlignment="Center"
+            Grid.Row="11" Grid.Column="2"
+            Width="100"
+            Margin="5"
+            x:Name="troj_wys"/>
+        <Button 
+            Grid.Row="10" Grid.Column="3"
+            Grid.RowSpan="4"
+            x:Name="Obicz_pole_trojkata"
+            Content="Obicz pole"
+            Margin="5" />
+        <Button 
+            Grid.Row="10" Grid.Column="4"
+            Grid.RowSpan="4"
+            x:Name="Obicz_obwod_trojkata"
+            Content="Obicz obwód"
+            Margin="5" />
     </Grid>
 </Window>
